@@ -3,6 +3,7 @@
 ## Spec anchor
 
 - Read `PRODUCT.md` first before any scaffolding, code, product, or architecture decision.
+- `PRODUCT.md` is local-only and gitignored, so it may be absent in a fresh clone; if it is absent, ask the user for the spec instead of assuming it exists in the repo.
 - `PRODUCT.md` wins on product and architecture, and the Expo skills only guide Expo implementation details where they do not conflict with it.
 - If a task or a skill conflicts with `PRODUCT.md`, follow `PRODUCT.md` and flag the conflict to the user.
 - Do not duplicate spec content into this file; point at `PRODUCT.md` instead so the two cannot drift.
